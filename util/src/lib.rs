@@ -15,6 +15,7 @@ use core::{iter, mem};
 use crate::transpose::transpose_in_place_square;
 
 pub mod array_serialization;
+pub mod checkpoint;
 pub mod linear_map;
 pub mod transpose;
 pub mod zip_eq;
